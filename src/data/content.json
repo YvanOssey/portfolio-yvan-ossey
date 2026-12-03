@@ -128,6 +128,68 @@
       "role": "Développement du site et de la billetterie dans le cadre de mon rôle de responsable développeur full-stack chez Ghostech."
     },
     {
+      "slug": "bros-burger",
+      "kinds": [
+        "web"
+      ],
+      "title": "Bro’s Burger",
+      "type": "Site vitrine de restaurant (maquette)",
+      "status": "En cours",
+      "year": "2026",
+      "short": "Proposition de site pour l’enseigne de burgers Bro’s Burger à Abidjan : carte complète avec les vrais prix, photos et vidéo du restaurant, deux adresses, pensé pour le téléphone.",
+      "image": {
+        "src": "img/brosburger.jpg",
+        "url": "bros-burger-six.vercel.app",
+        "caption": "Page d’accueil de la maquette en ligne",
+        "position": "center top",
+        "alt": "Page d’accueil de la maquette Bro’s Burger, avec un burger bacon cheddar détouré sur fond sombre"
+      },
+      "site": "https://bros-burger-six.vercel.app/",
+      "intro": "Une maquette de site réalisée à mon initiative pour présenter Bro’s Burger, ses burgers et ses deux restaurants d’Abidjan.",
+      "description": "Bro’s Burger n’avait pas de site : la carte, les prix et les adresses étaient dispersés dans les publications et les stories Instagram. J’ai conçu une proposition entièrement construite à partir de leurs vrais contenus : la carte complète et ses prix relevés sur leur story « Menu », leurs photos détourées et une vidéo de préparation tirée de leur compte. Le site est pensé d’abord pour le téléphone et les connexions mobiles d’Abidjan : le chargement initial passe d’environ 1,6 Mo à 400 Ko grâce aux images WebP et au chargement différé. Il s’agit d’une maquette de prospection, non officielle, présentée au restaurant.",
+      "stack": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "Canvas",
+        "WebP",
+        "Vercel"
+      ],
+      "signature": "Donner envie avant même la première bouchée.",
+      "audiences": "Les clients de Bro’s Burger à Abidjan, surtout sur téléphone, et les nouveaux clients qui cherchent la carte, les prix ou l’adresse la plus proche.",
+      "features": [
+        "Carte complète par catégories (burgers, hot dogs, entrées, frites, desserts, boissons) avec les prix réels",
+        "Vidéo de préparation du Double Smash, lue seulement quand elle est visible à l’écran",
+        "Deux adresses, Zone 4 et Riviera 3, avec appel et itinéraire en un clic",
+        "Barre d’actions fixe sur mobile : carte, appeler, itinéraire, Instagram",
+        "Animations de braises et parallaxe, allégées automatiquement sur les petits téléphones"
+      ],
+      "architecture": [
+        [
+          "Site",
+          "Page unique en HTML, CSS et JavaScript, sans framework"
+        ],
+        [
+          "Animations",
+          "Canvas pour les braises, parallaxe limitée au haut de page, arrêt quand l’onglet est caché"
+        ],
+        [
+          "Médias",
+          "Photos détourées et converties en WebP, vidéo MP4 chargée à la demande"
+        ],
+        [
+          "Performance",
+          "Chargement différé des images, effets réduits sur mobile, environ 400 Ko au premier affichage"
+        ],
+        [
+          "Hébergement",
+          "Vercel, déploiement automatique depuis GitHub"
+        ]
+      ],
+      "roleTitle": "Designer & développeur",
+      "role": "Démarche de prospection, collecte des contenus (carte, prix, photos, vidéo), détourage des visuels, design et développement du site, optimisation des performances et mise en ligne sur Vercel."
+    },
+    {
       "slug": "clairdroit",
       "kinds": [
         "fullstack",
